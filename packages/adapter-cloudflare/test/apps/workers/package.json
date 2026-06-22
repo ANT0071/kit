@@ -15,9 +15,9 @@
 		"@sveltejs/kit": "workspace:^",
 		"@sveltejs/vite-plugin-svelte": "catalog:",
 		"server-side-dep": "file:server-side-dep",
-		"svelte": "^5.38.5",
+		"svelte": "^5.55.7",
 		"vite": "catalog:",
-		"wrangler": "^4.14.3"
+		"wrangler": "^4.103.0"
 	},
 	"type": "module"
 }
